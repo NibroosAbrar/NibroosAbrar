@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://nibroos.vercel.app">
-    <img src="./assets/banner.gif" alt="Muhammad Nibroos Abrar: Software Engineer | Web and Mobile Application Developer" width="100%" />
+    <img src="./assets/banner-city.gif" alt="Muhammad Nibroos Abrar: Software Engineer | Web and Mobile Application Developer" width="100%" />
   </a>
 </p>
 
