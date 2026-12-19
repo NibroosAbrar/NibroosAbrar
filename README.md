@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://nibroos.vercel.app">
-    <img src="./assets/banner.png" alt="Muhammad Nibroos Abrar: Software Engineer | Web and Mobile Application Developer" width="100%" />
+    <img src="./assets/banner.gif" alt="Muhammad Nibroos Abrar: Software Engineer | Web and Mobile Application Developer" width="100%" />
   </a>
 </p>
 
@@ -38,9 +38,9 @@ Based in **Indonesia**, building production-grade **Go microservices**, **gRPC a
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=go,ts,py,js,dart,flutter,nextjs,react,tailwind,vitest,nodejs,fastapi,django,laravel,kafka,postgres,redis,mysql,prisma,pytorch,tensorflow,sklearn,opencv,docker,kubernetes,githubactions,jenkins,prometheus,grafana,aws,gcp,linux,git,vercel,arduino,raspberrypi&perline=12&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=go,ts,py,js,dart,flutter,nextjs,react,tailwind,vitest,nodejs,fastapi,django,laravel,kafka,postgres,redis,mysql,prisma,pytorch,tensorflow,sklearn,opencv,docker,kubernetes,githubactions,jenkins,prometheus,grafana,aws,gcp,linux,git,vercel,arduino,raspberrypi&perline=12&theme=light" />
-    <img alt="Muhammad Nibroos Abrar Tech Stack Icons: Go, TypeScript, Python, JavaScript, Dart, Flutter, Next.js, React, Tailwind CSS, Vitest, Node.js, FastAPI, Django, Laravel, Apache Kafka, PostgreSQL, Redis, MySQL, Prisma, PyTorch, TensorFlow, Scikit-learn, OpenCV, Docker, Kubernetes, GitHub Actions, Jenkins, Prometheus, Grafana, AWS, GCP, Linux, Git, Vercel, Arduino, Raspberry Pi" src="https://skillicons.dev/icons?i=go,ts,py,js,dart,flutter,nextjs,react,tailwind,vitest,nodejs,fastapi,django,laravel,kafka,postgres,redis,mysql,prisma,pytorch,tensorflow,sklearn,opencv,docker,kubernetes,githubactions,jenkins,prometheus,grafana,aws,gcp,linux,git,vercel,arduino,raspberrypi&perline=12&theme=dark" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=go%2Cts%2Cpy%2Cjs%2Cdart%2Cflutter%2Cnextjs%2Creact%2Ctailwind%2Cvitest%2Cnodejs%2Cfastapi%2Cdjango%2Claravel%2Ckafka%2Cpostgres%2Credis%2Cmysql%2Cprisma%2Cpytorch%2Ctensorflow%2Csklearn%2Copencv%2Cdocker%2Ckubernetes%2Cgithubactions%2Cjenkins%2Cprometheus%2Cgrafana%2Caws%2Cgcp%2Clinux%2Cgit%2Cvercel%2Carduino%2Craspberrypi&perline=12&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=go%2Cts%2Cpy%2Cjs%2Cdart%2Cflutter%2Cnextjs%2Creact%2Ctailwind%2Cvitest%2Cnodejs%2Cfastapi%2Cdjango%2Claravel%2Ckafka%2Cpostgres%2Credis%2Cmysql%2Cprisma%2Cpytorch%2Ctensorflow%2Csklearn%2Copencv%2Cdocker%2Ckubernetes%2Cgithubactions%2Cjenkins%2Cprometheus%2Cgrafana%2Caws%2Cgcp%2Clinux%2Cgit%2Cvercel%2Carduino%2Craspberrypi&perline=12&theme=light" />
+    <img alt="Muhammad Nibroos Abrar Tech Stack Icons: Go, TypeScript, Python, JavaScript, Dart, Flutter, Next.js, React, Tailwind CSS, Vitest, Node.js, FastAPI, Django, Laravel, Apache Kafka, PostgreSQL, Redis, MySQL, Prisma, PyTorch, TensorFlow, Scikit-learn, OpenCV, Docker, Kubernetes, GitHub Actions, Jenkins, Prometheus, Grafana, AWS, GCP, Linux, Git, Vercel, Arduino, Raspberry Pi" src="https://skillicons.dev/icons?i=go%2Cts%2Cpy%2Cjs%2Cdart%2Cflutter%2Cnextjs%2Creact%2Ctailwind%2Cvitest%2Cnodejs%2Cfastapi%2Cdjango%2Claravel%2Ckafka%2Cpostgres%2Credis%2Cmysql%2Cprisma%2Cpytorch%2Ctensorflow%2Csklearn%2Copencv%2Cdocker%2Ckubernetes%2Cgithubactions%2Cjenkins%2Cprometheus%2Cgrafana%2Caws%2Cgcp%2Clinux%2Cgit%2Cvercel%2Carduino%2Craspberrypi&perline=12&theme=dark" />
   </picture>
 </p>
 
