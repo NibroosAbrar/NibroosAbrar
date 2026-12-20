@@ -30,7 +30,7 @@
 
 ---
 
-Based in **Indonesia**, building production-grade **Go microservices**, **gRPC and Apache Kafka event-driven systems**, **ClickHouse/PostgreSQL data pipelines**, **Next.js/TypeScript web platforms**, **offline-first Flutter mobile apps**, and **AI/ML & WebGIS solutions** powering high-reliability billing, order lifecycle, payments, trouble ticketing, and field workforce operations. Explore my full engineering work, architecture case studies, and resume on [Nibroos's Portfolio](https://nibroos.vercel.app).
+Based in **Indonesia**, building production-grade **Web and Mobile Application**, **AI/ML and WebGIS solutions**. Explore my full engineering work, architecture case studies, and resume on [Nibroos's Portfolio](https://nibroos.vercel.app).
 
 ---
 
