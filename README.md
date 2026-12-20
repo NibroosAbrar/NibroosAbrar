@@ -52,9 +52,8 @@ Based in **Indonesia**, building production-grade **Go microservices**, **gRPC a
 
 ### Technical Writing
 
-<!-- BLOG-POST-LIST:START -->
-- [No Webhooks, No Callbacks: How to Scale Pull-Based Polling Without Killing Your Database](https://medium.com/@mnibroosabrar/pragmatic-system-design-efficient-api-polling-without-webhooks-b5693c335bf6) *(Jul 2026)*
-- [From Manual Processes to Automation: Deep Learning for Spatial Digitization in Agriculture](https://medium.com/@mnibroosabrar/no-more-manual-labeling-deep-learning-transforms-spatial-digitization-in-agriculture-c9d89bf98e4f) *(Jul 2025)*
+<!-- BLOG-POST-LIST:START -->- [No Webhooks, No Callbacks: How to Scale Pull-Based Polling Without Killing Your Database](https://medium.com/@mnibroosabrar/pragmatic-system-design-efficient-api-polling-without-webhooks-b5693c335bf6?source=rss-2f12f51364b5------2) *(Jul 2026)*
+- [From Manual Processes to Automation: Deep Learning for Spatial Digitization in Agriculture](https://medium.com/@mnibroosabrar/no-more-manual-labeling-deep-learning-transforms-spatial-digitization-in-agriculture-c9d89bf98e4f?source=rss-2f12f51364b5------2) *(Jul 2025)*
 <!-- BLOG-POST-LIST:END -->
 
 ---
