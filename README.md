@@ -30,7 +30,7 @@
 
 ---
 
-Based in **Indonesia**, building production-grade **Web and Mobile Application**, **AI/ML and WebGIS solutions**. Explore my full engineering work, architecture case studies, and resume on [Nibroos's Portfolio](https://nibroos.vercel.app).
+Based in **Jakarta, Indonesia**, building production-grade **Web and Mobile Application**, **AI/ML and WebGIS solutions**. Explore my full engineering work, architecture case studies, and resume on [Nibroos's Portfolio](https://nibroos.vercel.app).
 
 ---
 
